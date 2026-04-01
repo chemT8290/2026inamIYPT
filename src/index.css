@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-p1: #D85A30;
+  --color-p2: #7F77DD;
+  --color-p3: #1D9E75;
+  --color-p4: #378ADD;
+  --color-p5: #BA7517;
+  --color-p6: #E24B4A;
+}
+
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f4f3ee;
+  --bg-tertiary: #e8e6df;
+  --text-primary: #1a1a18;
+  --text-secondary: #5f5e5a;
+  --text-muted: #888780;
+  --border-light: rgba(0, 0, 0, 0.10);
+  --border-medium: rgba(0, 0, 0, 0.20);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-primary: #1a1a18;
+    --bg-secondary: #242420;
+    --bg-tertiary: #2e2e2a;
+    --text-primary: #f0ede8;
+    --text-secondary: #b4b2a9;
+    --text-muted: #888780;
+    --border-light: rgba(255, 255, 255, 0.08);
+    --border-medium: rgba(255, 255, 255, 0.16);
+  }
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.markdown-body {
+  line-height: 1.6;
+}
+
+/* KaTeX specific tweaks */
+.katex-display {
+  margin: 1em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
